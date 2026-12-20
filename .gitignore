@@ -6,3 +6,8 @@ mdi/*
 
 # Windows Explorer
 desktop.ini
+
+# secrets (security baseline)
+.env
+.env.*
+!.env.example
